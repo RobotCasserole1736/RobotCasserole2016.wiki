@@ -9,6 +9,10 @@ Nothing to see here! Yet!
 # Useful Links
 
 [WPIlib Java API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+
 [FRC Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
+
 [GRIP Image Processing](https://wpilib.screenstepslive.com/s/4485/m/50711)
+
 [First Stronghold Rules & Docs](http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
+
