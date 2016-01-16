@@ -3,7 +3,7 @@ FYI, there is a way to put kitten placeholders for images into webpages.
 
 Like this:
 
-![kitten?](http://placekitten.com/g/300/300)
+![kitten?](http://placekitten.com/g/800/300)
 
 Aww, isn't that *ADORABLE!!!!* Let's do another:
 
