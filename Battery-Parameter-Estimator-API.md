@@ -40,7 +40,7 @@ After updateEstimate() has been run, these three getter functions may be called 
 
 Given an estimated current draw from the robot, the battery parameter estimator will also provide an estimate of system voltage, given the present battery condition.
 
-   double estimated_Vsys = bat_est.getEstVsys(double Idraw_A);
+    double estimated_Vsys = bat_est.getEstVsys(double Idraw_A);
 
 Idraw_A is the estimated current to be drawn from the battery. The number returned is the predicted system voltage.
 
