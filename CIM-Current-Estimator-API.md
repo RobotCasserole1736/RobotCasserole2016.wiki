@@ -18,3 +18,13 @@ The controllerVDrop_V is the voltage drop induced by the motor controller in Vol
 ## Estimator Method
 
     double estimated_current = cur_est.getCurrentEstimate(double encoderSpeed_radpersec, double sytemVoltage_V, double motorCommand);
+
+The estimator method should be called any time an estimate of drawn current is needed. It returns the estimated current in Amperes.
+
+encoderSpeed_radpersec is the rotational velocity of the encoder, as measured in radians per second. systemVoltage_V is the voltage measured off the battery at the PDP, in Volts. The motorCommand is the [-1,1] ranged number which gets sent to the motor controller. 1 means full forward, -1 means full reverse, 0 means full stop.
+
+# Testing
+
+Validating the parameters of the CIM current estimator requires logging the actual current draw (measured on the PDP) of one bank of motors, and comparing the estimator and measurement results in "steady state" (ie, robot trolling along the ground at a constant speed). If these numbers match, it can be assumed that the estimator will perform better in transient conditions than the actual measurement (since the encoders have a higher bandwidth). 
+
+The method is most importantly used to evaluate if a given set of driver commands will cause the motor current to be excessive, given the present state of the robot (ie, how fast it's going). If the estimated current is too high, some limiting strategy must be employed.
