@@ -28,5 +28,9 @@ The Update Estimate method takes the most recent system voltage and current meas
 
 Just be sure to call updateEstimate every control loop.
 
-## Getting present estimate
+## Getting present estimates
+
+    double present_esr = bat_est.getEstESR();
+    double present_voc = bat_est.getEstESR();
+    double present_bat_est.getEstESR();
     
