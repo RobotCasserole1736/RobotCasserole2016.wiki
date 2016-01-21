@@ -6,7 +6,7 @@ It removes it by taking the median value of the last couple samples of the signa
 
 # Constructor
 
-   MedianFilter med_flt = new MedianFilter(int length, double init_val);
+    MedianFilter med_flt = new MedianFilter(int length, double init_val);
 
 The median filter must be constructed with two arguments. "length" defines how many samples will be considered. 10 or 15 is usually a good start. Bigger lengths will take out more noise, but induce more delay in the signal and have an exponential hit in processing time. "init_val" determines what the samples before the robot started sampling were. Obviously we don't actually know these, but we have to populate the initial filter with something. Usually this can just be zero (and the filter is innacurate until _length_ samples have been collected). For better accuracy set it to the first input to the filter, or to some guessed value as to what the first input should be.
 
