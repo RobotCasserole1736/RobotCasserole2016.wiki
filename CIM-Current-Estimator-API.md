@@ -2,6 +2,9 @@
 
 For the 2016 drivetrain control strategies, it is useful to be able to estimate the current which will be drawn if a certain motor command is given to the motor set on a gearbox. From physics, we can calculate the current draw through a motor given its speed and applied voltage, along with some physical parameters of the robot. This api wraps up this calculation into a nifty estimator method.
 
+
+Algorithm used is based on part of [this whitepaper](https://drive.google.com/file/d/0B2F89Kf8yBh9SFVYOEVuR1dXa00/view?usp=sharing)
+
 # Methods
 
 ## Constructor
