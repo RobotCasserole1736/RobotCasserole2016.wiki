@@ -21,3 +21,5 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 [First Stronghold Rules & Docs](http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 
+Encryption Password: @Ahead)Together!FRC^2016
+
