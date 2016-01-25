@@ -15,3 +15,11 @@ The median filter must be constructed with two arguments. "length" defines how m
     double output = med_filt.filter(double input);
 
 This is where the filter is actually applied to the signal. The input is the present value of the signal, and the output is the present value of the filtered version of the signal.
+
+# Operation
+
+The median filter takes a time-varying input and outputs the median value of that over the past few samples. How many samples are considered is controlled by the length of the filter. By taking the median, the filter rejects large, random perturbations to the signal value (shot noise). See this graph for another explanation:
+
+![Median Filter Operation](http://www.originlab.com/doc%5Cen/UserGuide/images/Smoothing/Smoothing1.gif)
+
+Since this median operation only looks backward in time, the longer filter lengths induce delay into the signal. Additionally, since taking the median involves a sort operation, there is a non-linear relationship between processing time and filter length (ie, doubling the length will more than double the time to process).
