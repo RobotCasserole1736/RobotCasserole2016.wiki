@@ -22,11 +22,11 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 ### Peripherals
 
-[Gyroscope](TBD)
+[Gyroscope](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/I2C-Gyro-API)
 
 [Color Sensor](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Color-Sensor-API)
 
-[LIDAR](TBD)
+[LIDAR](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/LIDAR-API)
 
 ### Estimators
 
