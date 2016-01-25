@@ -15,3 +15,11 @@ The averaging filter must be constructed with two arguments. "length" defines ho
     double output = afv_filt.filter(double input);
 
 This is where the filter is actually applied to the signal. The input is the present value of the signal, and the output is the present value of the filtered version of the signal.
+
+# Operation
+
+Fundamentally, an averaging filter will reduce the amount of noise in a signal, at the cost of inducing delay. This image shows this effect quite well:
+
+![Avg Filter Operation](http://matlab.izmiran.ru/help/toolbox/signal/filtfila.gif)
+
+Notice the solid line is a very noisy sine wave, while the output (the dotted line) is much smoother. However, the dotted line's peaks and valleys occur some delay after the peak/valley of the input signal. This is the fundamental engineering tradeoff of averaging filters - the more smoothing which is applied, the more delayed the propagation from input to output becomes.
