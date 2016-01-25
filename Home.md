@@ -4,12 +4,40 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 # Table of Contents
 
+## Algorithms!
+
 [Drivetrain Controls](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Drivetrain-Controls-Algorithm)
 
 [Network Structure](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Network-Structure)
 
 [Vision Tracking](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Vision-Tracking)
 
+## Custom APIs
+
+### Filters
+
+[Averaging](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/AveragingFilter-API)
+
+[Median](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Median-Filter-API)
+
+### Peripherals
+
+[Gyroscope](TBD)
+
+[Color Sensor](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Color-Sensor-API)
+
+[LIDAR](TBD)
+
+### Estimators
+
+[CIM motor Current Draw](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/CIM-Current-Estimator-API)
+
+[Battery Parameters](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Battery-Parameter-Estimator-API)
+
+
+### DataLogging
+
+[Onboard Datalogger](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Robot-Datalogging-API)
 
 # Useful Links
 
