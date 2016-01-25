@@ -12,7 +12,7 @@ The averaging filter must be constructed with two arguments. "length" defines ho
 
 # Methods
 
-    double output = afv_filt.filter(double input);
+    double output = avg_filt.filter(double input);
 
 This is where the filter is actually applied to the signal. The input is the present value of the signal, and the output is the present value of the filtered version of the signal.
 
