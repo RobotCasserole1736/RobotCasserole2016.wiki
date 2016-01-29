@@ -30,3 +30,19 @@ Call this method once per control loop, or at least once before attempting to ge
     ret_val = colorSen.readColors();
 
 
+## Getting the results of a Data Acquisistion
+
+After data has been acquired from the sensor, specific values of interest may be queried. The red, green, blue, and clear values may be achieved. These methods will return an integer which is 0 for very dark, and bigger for very bright.
+
+    red_reading = colorSen.getRedVal();
+    green_reading = colorSen.getGreenVal();
+    blue_reading = colorSen.getBlueVal();
+    clear_reading = colorSen.getClearVal();
+
+# Shutting down the Sensor
+
+No real need to do this, so not yet implemented.
+
+# Error Management
+
+Always check the return value of the .init() and .readColors() methods to ensure the sensor is operational. If either of these return non-zero, the values from any of the .get*Val() methods should not be trusted for control decisions.
