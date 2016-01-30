@@ -30,7 +30,9 @@ Internally, all the led colors are stored in a large buffer of bytes called the 
 
 ## Update Colors
 
-After calling clearColorBuffer or setLEDColor, the LED's won't actually change color right away - these methods only change the internal data structures to match what you want the colors to look like. Once you have set all led's internally to what colors you want, you need to push those updates out to the physical LED strips. updateColors() is the method to do this - it takes the internal colorBuffer and writes it out the the LED strip, which changes their colors. It takes no arguments, but 
+After calling clearColorBuffer or setLEDColor, the LED's won't actually change color right away - these methods only change the internal data structures to match what you want the colors to look like. Once you have set all led's internally to what colors you want, you need to push those updates out to the physical LED strips. updateColors() is the method to do this - it takes the internal colorBuffer and writes it out the the LED strip, which changes their colors. It takes no arguments, but will return 0 on a successful write and non-zero on any issues. 
+
+The function is lazy - if you have not updated the color since the last time it was called, it will not actually write to SPI and just return silently.
 
     int ret_val = updateColors();
 
