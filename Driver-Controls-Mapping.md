@@ -5,10 +5,8 @@ Please note this is
 |----------|--------|----------|-----------------|
 | LX       | Axis   |          |                 |
 | LY       | Axis   | Fwd/Rev  | Controls forward and reverse motion of robot |
-| LPress   | Button |          |                 |
 | RX       | Axis   | CROT     | Controls rotational motion of the robot |
 | RY       | Axis   |          |                 |
-| RPush    | Button |          |                 |
 | LBumper  | Button | Upshft   | Commands the robot to shift into high gear |
 | RBumper  | Button | Dnshft   | Commands the robot to shift into low gear |
 | Triggers | Axis   |          |                 |
@@ -28,10 +26,8 @@ Please note this is
 |----------|--------|----------|-----------------|
 | LX       | Axis   |          |                 |
 | LY       | Axis   | Climb Mechanism Extension  | Extends or retracts the tape measure for placing the climb hook |
-| LPress   | Button |          |                 |
 | RX       | Axis   | Sally Port Arm Axis 1 | TBD          |
 | RY       | Axis   | Sally Port Arm Axis 2 | TBD          |
-| RPush    | Button |          |                 |
 | LBumper  | Button | Command Intake | While held, intake motors are run until button released or a ball is detected lodged in the carry position |
 | RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction |
 | Triggers | Axis   | Winch Retract | Retracts winch to raise robot |
