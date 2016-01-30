@@ -1,5 +1,7 @@
  *** TENTATIVE DRAFT UNTIL FURTHER NOTICE ***
 
+![Xbox controller](https://upload.wikimedia.org/wikipedia/commons/2/2c/360_controller.svg)
+
 # Driver 1 (Drivetrain) - XBOX Controller
 | Input    | Type   | Function | Description     |
 |----------|--------|----------|-----------------|
