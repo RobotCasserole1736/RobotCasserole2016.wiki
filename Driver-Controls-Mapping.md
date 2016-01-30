@@ -34,12 +34,12 @@ Please note this is
 | RPush    | Button |          |                 |
 | LBumper  | Button | Command Intake | when pressed, intake arm is lowered. While held, intake motors are run until button released or a ball is detected lodged in the carry position |
 | RBumper  | Button | Command Eject  | Pressed, intake arm is raised. While held, intake motors are run in the eject direction |
-| Triggers | Axis   |          |                 |
-| A        | Button |          |                 |
+| Triggers | Axis   | Winch Retract | Retracts winch to raise robot |
+| A        | Button | Command Shot | Begins shoot-ball routine |
 | B        | Button |          |                 |
 | X        | Button |          |                 |
 | Y        | Button |          |                 |
 | Back     | Button |  Intake Override  | When held, intake motors are turned at full power to intake. Does not acknowledge "ball present" sensor - designed to help clear jams. |
-| Start    | Button |          |                 |
+| Start    | Button | Winch Enable | Must be held down to enable retracting the winch |
 |          |        |          |                 |
 |          |        |          |                 |
