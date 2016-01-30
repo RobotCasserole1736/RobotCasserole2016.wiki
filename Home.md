@@ -30,7 +30,7 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 [LIDAR](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/LIDAR-API)
 
-[LED Strip](https://www.adafruit.com/datasheets/APA102.pdf)
+[LED Strip](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/LED-DotStar-Strip-API)
 
 ### Estimators
 
