@@ -1,4 +1,4 @@
-Please note this is 
+ *** TENTATIVE DRAFT UNTIL FURTHER NOTICE ***
 
 # Driver 1 (Drivetrain) - XBOX Controller
 | Input    | Type   | Function | Description     |
