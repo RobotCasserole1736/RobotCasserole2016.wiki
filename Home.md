@@ -8,6 +8,8 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 [Drivetrain Controls](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Drivetrain-Controls-Algorithm)
 
+[Pneumatics](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Pneumatic-System)
+
 [Network Structure](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Network-Structure)
 
 [Vision Tracking](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Vision-Tracking)
@@ -27,6 +29,8 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 [Color Sensor](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Color-Sensor-API)
 
 [LIDAR](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/LIDAR-API)
+
+[LED Strip](https://www.adafruit.com/datasheets/APA102.pdf)
 
 ### Estimators
 
