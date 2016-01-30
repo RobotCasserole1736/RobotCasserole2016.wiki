@@ -14,10 +14,10 @@ There are some solenoids on the robot. All are double-solenoids (one circuit to 
 
 The following variables map each double solenoid to the physical ports numbers they are connected to on the Pneumatic Control Module (PCM). Confirm these connections with electrical team.
 
-    static final int SHIFTER_SOL_PCM_PORT_A = 1;
-    static final int SHIFTER_SOL_PCM_PORT_B = 2;
-    static final int INTAKE_SOL_PCM_PORT_A = 3;
-    static final int INTAKE_SOL_PCM_PORT_B = 4;
+    static final int SHIFTER_SOL_PCM_PORT_FWD = 1;
+    static final int SHIFTER_SOL_PCM_PORT_REV = 2;
+    static final int INTAKE_SOL_PCM_PORT_FWD = 3;
+    static final int INTAKE_SOL_PCM_PORT_REV = 4;
 
 # Controls
 
