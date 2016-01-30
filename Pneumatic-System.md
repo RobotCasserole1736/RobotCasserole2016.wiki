@@ -15,4 +15,19 @@ There are some solenoids on the robot. All are double-solenoids (one circuit to 
 The following variables map each double solenoid to the physical ports numbers they are connected to on the Pneumatic Control Module (PCM). Confirm these connections with electrical team.
 
     static final int SHIFTER_SOL_PCM_PORT_A = 1;
-    static final int SHIFTER_SOL_PCM_PORT_B = 1;
+    static final int SHIFTER_SOL_PCM_PORT_B = 2;
+    static final int INTAKE_SOL_PCM_PORT_A = 3;
+    static final int INTAKE_SOL_PCM_PORT_B = 4;
+
+# Controls
+
+The driver will command lots of different things, and some things will be determined internally. Assume the following boolean variables exist
+
+    boolean upshift_commanded;
+    boolean dnshift_commanded;
+    boolean intake_up_commanded;
+    boolean intake_dn_commanded; 
+
+Each of these booleans should be analyzed every control loop, and the solenoid positions should be adjusted accordingly.
+
+The value of these booleans will have to be populated from driver inputs from joysticks, or other internal conditions detected (such as auto-downshift signals).
