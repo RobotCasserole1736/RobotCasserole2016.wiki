@@ -12,10 +12,10 @@
 | LBumper  | Button | Upshft   | Commands the robot to shift into high gear |
 | RBumper  | Button | Dnshft   | Commands the robot to shift into low gear |
 | Triggers | Axis   | Auto-Align | Execute auto-alignment routine  |
-| A        | Button | Cam Fwd  | Move camera to the drive-fwd position  |
-| B        | Button | Cam Rev  | Move camera to the drive-reverse position  |
-| X        | Button | Cam Shoot | Move camera to the shooting position |
-| Y        | Button | Cam Climb | Move camera to the climbing view position |
+| Y        | Button | Cam Fwd  | Move camera to the drive-fwd position  |
+| A        | Button | Cam Rev  | Move camera to the drive-reverse position  |
+| B        | Button | Cam Shoot | Move camera to the shooting position |
+| X        | Button | Cam Climb | Move camera to the climbing view position |
 | Back     | Button | Compressor Enable  | When pressed, compressor is set to the "running" state (default on power-up |
 | Start    | Button | Compressor Disable | When pressed, compressor is turned off (not default - for "emergency" operation only) |
 |          |        |          |                 |
