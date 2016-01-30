@@ -11,7 +11,7 @@
 | RY       | Axis   |          |                 |
 | LBumper  | Button | Upshft   | Commands the robot to shift into high gear |
 | RBumper  | Button | Dnshft   | Commands the robot to shift into low gear |
-| Triggers | Axis   |          |                 |
+| Triggers | Axis   | Auto-Align | Execute auto-alignment routine  |
 | A        | Button | Cam Fwd  | Move camera to the drive-fwd position  |
 | B        | Button | Cam Rev  | Move camera to the drive-reverse position  |
 | X        | Button | Cam Shoot | Move camera to the shooting position |
