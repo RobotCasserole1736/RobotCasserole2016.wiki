@@ -29,9 +29,9 @@
 | RX       | Axis   | Sally Port Arm Axis 1 | TBD          |
 | RY       | Axis   | Sally Port Arm Axis 2 | TBD          |
 | LBumper  | Button | Command Intake | While held, intake motors are run until button released or a ball is detected lodged in the carry position |
-| RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction |
+| RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction. Auto-stop when ball detected in intake |
 | Triggers | Axis   | Winch Retract | Retracts winch to raise robot |
-| B        | Button | Command Shot | Injects ball into spinning launch wheel |
+| B        | Button | Command Shot | When held, Injects ball into spinning launch wheel |
 | A        | Button | Lower Intake Arm | When pressed, arm intake is moved to the down position  |
 | Y        | Button | Raise Intake Arm | When pressed, arm intake is moved to the up position  |
 | X        | Button | Command Prep-to-shoot | moves ball to prep-to-shoot pos then spools up launch wheel |
