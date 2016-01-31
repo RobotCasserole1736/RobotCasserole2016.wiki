@@ -12,4 +12,4 @@ Launch motors and Intake motors
 
 # State diagram
 
-![State Diagram](http://i.imgur.com/CFlbxcI.png)
+![State Diagram](http://i.imgur.com/z5ls6Qm.png)
