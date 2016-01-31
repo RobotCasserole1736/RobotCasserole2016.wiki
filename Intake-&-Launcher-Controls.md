@@ -30,6 +30,52 @@ Additionally, the Driver Station and/or LED's will be adjusted per the current s
 
 ## State Meanings
 
+### Stopped, No Ball
+
+This is the state entered when the robot is first turned on. In this state, the meaning is the robot has no ball in its intake and is not running any motors.
+
+### Intake
+
+When commanded, the intake will begin running and attempt to capture a ball. As long as the driver holds the intake button down, the intake will continue to run. If a ball is acquired and is detected in the carry position, the intake will be stopped regardless of driver commands.
+
+### Eject
+
+The driver always has the ability to command the intake motors to eject whatever they have captured. From any state, if the eject button is pressed, the intake motors should run in reverse as long as that button his held. After release, a ball should not be assumed to be in the carry position.
+
+### Carry Ball
+
+In this state, the sensor has confirmed that a ball is safely lodged in the carry position. In this case, the intake motors should not attempt to further intake the ball, as this would just tear up the field element (a penalty! zoinks!). Until the ball either is dislodged (perhaps by a violent external force?) or the launch sequence is commanded, no motors should run. 
+
+This is the state that the robot should be in while transporting a ball around the field.
+
+### Retract
+
+This is the first step in the launch sequence. The carry position holds the ball against the launch wheel to lock it securely. However, this prevents the launch wheel from spooling up without prematurely ejecting the ball. To counter this, a brief state is needed to retract the ball slightly so it is not in contact with the launch wheel. 
+
+It is guessed that simply reversing the intake motor at a slow velocity for a fixed period of time will be sufficent to consistently retract the ball away from the launch wheel. Alternatively, an encoder may be queried to ensure the retraction phase rotates the intake by a specific number of degrees.
+
+### Wait for SpoolUp
+
+Once the ball has been retracted, it is time to start getting the launch wheel up to speed. In this state, the launch wheel setpoint is commanded to the proper launch velocity. The error is monitored - once the launch wheel is sufficiently close to its setpoint, we can move to the next state.
+
+### Wait for Launch
+
+In this state, the launch wheel is rotating sufficiently fast to power the boulder into the goal. If the wheel ever deviates from the speed setpoint, we will regress into the previous state and wait for the proper speed to be achieved. Once the driver commands a launch, we progress to the next speed.
+
+### Launch
+
+At this point, the launch wheel is going sufficiently fast and the driver desires to launch the ball. Therefore, while the launch wheel continues to spin at launch speed, the intake is engaged at a specific speed to deliver the ball into the launch wheel.
+
+The delivery should last for a minimum period of time. After that time has expired, the delivery may continue as long as the driver has the launch button depressed.
+
+### Wait for SpoolDown
+
+Once the ball has been launched, it will take some time for the launch wheel speed to decrease back to stop. It is required to wait for the stop condition before picking up another boulder (this is to prevent premature ejection). 
+
+### Intake Override
+
+### Carry Ball Override
+
 ## Launch wheel encoder fault detection
 
 ## Tunable Constants
@@ -47,6 +93,10 @@ This is the speed to run the intake motor at while in Eject state.
     public static final double INTAKE_RETRACT_SPEED = -0.1;
 
 This is the speed to run the intake motor at while in Retract state.
+
+    public static final double INTAKE_RETRACT_TIME_S = 0.2;
+
+This is the amount of time (in sec) to reverse the intake motors during the retract phase.
 
     public static final double LAUNCH_SPEED_RPM = 3000;
 
@@ -71,5 +121,3 @@ This is the threshold speed which must be attained before the transistion from W
 These variables define the parameters under which the encoder is considered faulted. The min/max current draws should reflect that of the expected motor current draw under nominal load (just the launch wheel rotating). The denounce time should reflect a sufficient amount of time (perhaps avg. time X 2?) for the error to get within the allowable margin. 
 
 Stop speeds may always be assumed to be zero.
-
-##
