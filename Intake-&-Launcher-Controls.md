@@ -98,7 +98,7 @@ In the event of an intake sensor failure, we will not be able to determine if a 
 
 To overcome this, a special intake button is provided which bypasses the sensor restriction. This button should be used with caution, as not stopping the intake with a ball in the carry position can easily damage the ball.
 
-When the intake override button is pressed, regardless of current state, the intake motors are run at a given speed to intake a ball. Once the button is released, it is assumed that a ball has been put in the carry position (since the sensor data cannot be trusted).
+When the intake override button is pressed and held, regardless of current state, the intake motors are run at a given speed to intake a ball. Once the button is released, it is assumed that a ball has been put in the carry position (since the sensor data cannot be trusted).
 
 ### Carry Ball Override
 
@@ -106,7 +106,7 @@ Once the intake override button is released, we transition to this state. Again,
 
 ## Overall
 
-For the "Any State" blocks, Eject should take priority over Intake Override. At any time, if no exit condition for a state is met, the robot should remain int he current state.
+For the "Any State" blocks, Eject should take priority over Intake Override. At any time, if no exit condition for a state is met, the robot should remain in the current state.
 
 ## Launch wheel encoder fault detection
 
@@ -172,6 +172,10 @@ This is the amount of time (in sec) to reverse the intake motors during the retr
     public static final double LAUNCH_SPEED_RPM = 3000;
 
 This is the RPM speed setpoint for the launch motor in the Wait for Spoolup, Wait for Launch, and Launch states.
+
+    public static final double INTAKE_LAUNCH_FEED_SPEED = 0.8;
+
+This is the speed to run the intake motor when feeding the boulder to the launch wheel during the Launch state.
 
     public static final double LAUNCH_SPEED_ERR_LMT_RPM = 300;
 
