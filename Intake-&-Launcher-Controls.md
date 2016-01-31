@@ -22,6 +22,12 @@ The output of the algorithm primarily controls two motors:
 
 Additionally, the Driver Station and/or LED's will be adjusted per the current state of the system.
 
+# Driver operation
+
+This section will describe how the maipulator operator (driver 2) will provide inputs to the algorithm.
+
+At the start of teleop, the main driver will approach a boulder with the intent to pick it up. As the robot approaches, the manipulator operator should press and hold the **Intake Button**.
+
 # State diagram
 
 ![State Diagram](http://i.imgur.com/FytlsmM.png)
@@ -84,7 +90,49 @@ When the intake override button is pressed, regardless of current state, the int
 
 Once the intake override button is released, we transition to this state. Again, the sensor data cannot be trusted, so it is simply assumed that a ball is in the carry position and never dislodges. If, while in this state, the driver requests the start of a launch sequence, that request is simply honored under the assumption a ball is in the intake. Additionally, we will never transition back to the init state from this state since we have no knowledge of whether the ball has been dislodged or not.
 
+## Overall
+
+For the "Any State" blocks, Eject should take priority over Intake Override. At any time, if no exit condition for a state is met, the robot should remain int he current state.
+
 ## Launch wheel encoder fault detection
+
+An additional failure mode considered is the loss of the launch wheel encoder. Due to excessive vibration, physical contact, acts of God, etc., the encoder may not produce the proper speed signal waveform. In this case, it is assumed that the speed reading will go to zero (technically in range)(also, non-zero speed reading failures are not considered).
+
+In this case, the PID algorithm will always report a large error, and the I term will cause the motor to go to full speed.
+
+Detecting this condition requires a few constraints:
+
+  * The current draw of the motor (as measured by the PDP) must be between some min/max thresholds 
+    * These thresholds should be based on the motor's current draw while powering the launch wheels with 12V applied. 
+    * The max/min ensure that the motor itself has not failed, and the zero encoder reading is correct.
+  * The launch wheel speed error must be outside the acceptable range for a given length of time
+    * This time should correspond to the amount of time it takes the launch wheel to go from stopped to full speed with 12V applied, plus some margin of error. 
+    * The reasoning here is that the motor should be given some time to get to its desired speed. If it can't get there in a normal amount of time, something weird is probably happening.
+
+Since the motor cannot be controlled closed-loop at this point, it is assumed that the full-speed motor will be good-enough for launching the ball. In either case, the motor-failed condition will be reported to the the Driver Station so the drive team may make the correct decision (go for high vs. low goal).
+
+To use this error condition, wait for the designated length of time, then sample the motor current value. If the value is within the specified min/max range, assume the encoder is faulted. Allow the transition from Wait for SpoolUp to Wait for Launch regardless of error. 
+
+## Things to Log to CSV
+
+Be sure to properly utilize the CSV for debugging this algorithm! Things to log from this algorithm:
+
+  * Present state
+  * Launch motor current draw
+  * Intake motor current draw
+  * Driver Intake/Eject/Launch/Override commands.
+  * Launch wheel commanded setpoint
+  * Launch wheel actual speed (RPM)
+  * Ball in Carry Pos. Sensor state
+  * Intake motor command
+
+## Implementation details
+
+This algorithm should be implemented as its own state machine in its own class. The class should be instantiated once per power-cycle of the roboRIO and maintain state between autonomous, teleop, and disabled (ex: if there is a ball in the carry position at the end of autonomous, the first state in teleop should be "Carry Ball").
+
+It is recommended to create an enumeration for the states possible. Use two variables, present state and next state. On a switch case will activate the proper logic for the present state. Each loop should calculate next state based on present state and driver inputs.
+
+During Autonomous, the inputs should command the state machine the same way the driver would provide inputs from the controller.
 
 ## Tunable Constants
 
