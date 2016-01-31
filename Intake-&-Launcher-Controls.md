@@ -27,3 +27,27 @@ Additionally, the Driver Station and/or LED's will be adjusted per the current s
 ![State Diagram](http://i.imgur.com/FytlsmM.png)
 
 # Algorithm Description
+
+## State Meanings
+
+## Tunable Constants
+
+The following are the tuned constants with suggested initial values.
+
+   public static final double INTAKE_IN_SPEED = 1.0;
+
+This is the speed to run the intake motor at while in Intake or Intake Override states.
+ 
+   public static final double INTAKE_EJECT_SPEED = -1.0;
+
+This is the speed to run the intake motor at while in Eject state.
+
+   public static final double INTAKE_RETRACT_SPEED = -0.1;
+
+This is the speed to run the intake motor at while in Retract state.
+
+   public static final double LAUNCH_SPEED_RPM = 3000;
+
+This is the RPM speed setpoint for the launch motor in the Wait for Spoolup, Wait for Launch, and Launch states.
+
+##
