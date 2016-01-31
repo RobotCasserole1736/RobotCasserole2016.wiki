@@ -80,7 +80,7 @@ Once the ball has been retracted, it is time to start getting the launch wheel u
 
 ### Wait for Launch
 
-In this state, the launch wheel is rotating sufficiently fast to power the boulder into the goal. If the wheel ever deviates from the speed setpoint, we will regress into the previous state and wait for the proper speed to be achieved. Once the driver commands a launch, we progress to the next speed.
+In this state, the launch wheel is rotating sufficiently fast to power the boulder into the goal. If the wheel ever deviates from the speed setpoint, we will regress into the previous state and wait for the proper speed to be achieved. Once the driver commands a launch, we progress to the next state.
 
 ### Launch
 
