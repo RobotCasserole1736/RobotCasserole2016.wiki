@@ -26,7 +26,21 @@ Additionally, the Driver Station and/or LED's will be adjusted per the current s
 
 This section will describe how the maipulator operator (driver 2) will provide inputs to the algorithm.
 
-At the start of teleop, the main driver will approach a boulder with the intent to pick it up. As the robot approaches, the manipulator operator should press and hold the **Intake Button**.
+At the start of teleop, the robot will approach a boulder with the intent to pick it up. As the robot approaches, the manipulator operator should press and hold the **Intake Button**. The boulder will be drawn into the robot and pulled into the carry position.
+
+Once in the carry position, the intake will automatically shut off. At this point, the **Intake Button** may be released. The robot should then be driven toward and up to one of the goals.
+
+If scoring in the low goal is desired, the manipulator operator should press and hold the **Eject Button** until the builder is delivered into the low goal
+
+If scoring in the high goal is desired, the manipulator operator should press and release the **Prep to Shoot Button** as the robot drives up to the goal (but not while on the defenses). This will prep the launch system. Once the robot is in position (as verified by the camera), the manipulator operator should press and hold the **Launch Button** until the builder has been fully ejected from the launcher.
+
+If a more rapid launch is needed, the manipulator operator may instead press and hold the **Launch Button**. This will force the launch mechanism through the full launch sequence as fast as possible.
+
+If at any time it is desired to get rid of a boulder in the intake system, press and hold the **Eject Button** until the boulder is ejected from the intake.
+
+In the event of a failure of the "Ball in Carry Position" sensor, the manipulator operator may press and hold the **Intake Override Button**. This will run the intake to pull in boulders, but will not automatically stop once the builder is in the carry position. Additionally, when the button is releases, it will be assumed that the boulder is seated properly in the carry position. The operator must take care to ensure the ball is in fact seated properly, and not run the intake too long - this might damage the boulder and induce a penalty.
+
+In the event of a launch motor encoder failure, the system will still progress through states as normal. However, there may be a slight increase in the launch prep time, and accuracy may be decreased.
 
 # State diagram
 
