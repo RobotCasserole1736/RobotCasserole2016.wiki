@@ -139,6 +139,7 @@ Be sure to properly utilize the CSV for debugging this algorithm! Things to log 
   * Launch wheel actual speed (RPM)
   * Ball in Carry Pos. Sensor state
   * Intake motor command
+  * Launch wheel encoder good/bad status
 
 ## Implementation details
 
