@@ -70,11 +70,19 @@ The delivery should last for a minimum period of time. After that time has expir
 
 ### Wait for SpoolDown
 
-Once the ball has been launched, it will take some time for the launch wheel speed to decrease back to stop. It is required to wait for the stop condition before picking up another boulder (this is to prevent premature ejection). 
+Once the ball has been launched, it will take some time for the launch wheel speed to decrease back to stop. It is required to wait for the stop condition before picking up another boulder (this is to prevent premature ejection). Before allowing the intake to be run again, wait until the launch wheel speed has dropped below a given threshold (maybe ~100RPM or so). After the launch wheel speed is slow enough, return to the initial state. After this, the whole intake/launch sequence may start over.
 
 ### Intake Override
 
+In the event of an intake sensor failure, we will not be able to determine if a ball is in the carry position or not. Additionally, since the sensor just produces a boolean, it is guarnteed to fail in range (ie, get stuck at 1 or 0). In either case, the failure is undetectable in software, and will limit operation severely. 
+
+To overcome this, a special intake button is provided which bypasses the sensor restriction. This button should be used with caution, as not stopping the intake with a ball in the carry position can easily damage the ball.
+
+When the intake override button is pressed, regardless of current state, the intake motors are run at a given speed to intake a ball. Once the button is released, it is assumed that a ball has been put in the carry position (since the sensor data cannot be trusted).
+
 ### Carry Ball Override
+
+Once the intake override button is released, we transition to this state. Again, the sensor data cannot be trusted, so it is simply assumed that a ball is in the carry position and never dislodges. If, while in this state, the driver requests the start of a launch sequence, that request is simply honored under the assumption a ball is in the intake. Additionally, we will never transition back to the init state from this state since we have no knowledge of whether the ball has been dislodged or not.
 
 ## Launch wheel encoder fault detection
 
