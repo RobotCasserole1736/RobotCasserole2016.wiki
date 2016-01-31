@@ -44,7 +44,7 @@ In the event of a launch motor encoder failure, the system will still progress t
 
 # State diagram
 
-![State Diagram](http://i.imgur.com/FytlsmM.png)
+![State Diagram](http://i.imgur.com/3b3OkNR.png)
 
 # Algorithm Description
 
