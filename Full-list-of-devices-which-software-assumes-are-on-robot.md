@@ -1,11 +1,11 @@
   * Drivetrain
       * 4 motor controllers for drivetrain
       * quadrature encoder for each side of drivetrain
-	  * PDB w/ CAN connected (for measuring voltage and current overall and per motor)
+      * PDB w/ CAN connected (for measuring voltage and current overall and per motor)
   * Launch & Intake mechanisms
       * 1 SRX + encoder for launch wheel
       * 1 motor controller for intake wheels
-	  * 1 digitalInput sensor for indicating ball in carry position
+      * 1 digitalInput sensor for indicating ball in carry position
   * Pneumatics
       * compressor + limit switch
       * analog pressure sensor upstream of regulator
@@ -23,4 +23,4 @@
       * 1 Axis webcamera
   * Decorations
       * DotStar LED's
-	  * Analog "volume" input 
+      * Analog "volume" input 
