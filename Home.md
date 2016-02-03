@@ -4,6 +4,13 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 # Table of Contents
 
+## Robot Specs
+
+[Handled Electrical Devices](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Home/_edit)
+
+[Controller Function Mapping](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Driver-Controls-Mapping)
+
+
 ## Algorithms!
 
 [Drivetrain Controls](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Drivetrain-Controls-Algorithm)
@@ -15,13 +22,6 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 [Vision Tracking](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Vision-Tracking)
 
 [Intake & Launcher Sequencing](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Intake-&-Launcher-Controls)
-
-### Robot Specs
-
-[Handled Electrical Devices](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Home/_edit)
-
-[Controller Function Mapping](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Driver-Controls-Mapping)
-
 
 ## Custom APIs
 
