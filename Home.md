@@ -8,8 +8,6 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 [Drivetrain Controls](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Drivetrain-Controls-Algorithm)
 
-[Controller Function Mapping](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Driver-Controls-Mapping)
-
 [Pneumatics](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Pneumatic-System)
 
 [Network Structure](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Network-Structure)
@@ -21,6 +19,8 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 ### Robot Specs
 
 [Handled Electrical Devices](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Home/_edit)
+
+[Controller Function Mapping](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Driver-Controls-Mapping)
 
 
 ## Custom APIs
