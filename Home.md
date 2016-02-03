@@ -18,6 +18,11 @@ Welcome to the RobotCasserole2016 wiki! This set of pages will be used to docume
 
 [Intake & Launcher Sequencing](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Intake-&-Launcher-Controls)
 
+### Robot Specs
+
+[Handled Electrical Devices](https://github.com/RobotCasserole1736/RobotCasserole2016/wiki/Home/_edit)
+
+
 ## Custom APIs
 
 ### Filters
