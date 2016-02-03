@@ -165,7 +165,7 @@ This is the speed to run the intake motor at while in Eject state.
 
 This is the speed to run the intake motor at while in Retract state.
 
-    public static final double INTAKE_RETRACT_TIME_S = 0.2;
+    public static final double INTAKE_RETRACT_TIME_LOOPS = 5;
 
 This is the amount of time (in sec) to reverse the intake motors during the retract phase.
 
@@ -181,7 +181,7 @@ This is the speed to run the intake motor when feeding the boulder to the launch
 
 This is the maximum allowable error for governing transitions between the Wait for SpoolUp and Wait for Launch states.
 
-    public static final double MIN_LAUNCH_TIME_THRESH_S = 1.5;
+    public static final double MIN_LAUNCH_TIME_THRESH_LOOPS = 50;
 
 This is the timer threshold for the transition from the Launch to Wait for SpoolDown state 
 
