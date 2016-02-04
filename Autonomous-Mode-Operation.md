@@ -7,7 +7,7 @@
   3. Drive straight for a given period of time (~10 sec) and use gyro to keep going straight
     * crosses uneven defense
 
-# Modes out of Scope (based on estimated time available to tune on robot
+# Modes out of Scope (based on estimated time available to tune on robot)
 
   1. Cross uneven defense, deliver boulder, and return in prep for getting a second boulder
   2. Cross uneven defense, align to shoot, drive up to low goal, score low goal
