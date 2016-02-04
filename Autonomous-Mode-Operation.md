@@ -9,6 +9,8 @@
 
 # Modes out of Scope (based on estimated time available to tune on robot
 
-  4. Drive straight for period of time, eject ball, and then drive back for a slightly shorter period of time, keep straight with gyro
-    * Cross uneven defense, deliver boulder, and return in prep for getting a second boulder
+  1. Cross uneven defense, deliver boulder, and return in prep for getting a second boulder
+  2. Cross uneven defense, align to shoot, drive up to low goal, score low goal
+  3. Cross uneven defense, align to shoot, score high goal
+  4. Block other robots from acquiring a second ball in autonomous
 
