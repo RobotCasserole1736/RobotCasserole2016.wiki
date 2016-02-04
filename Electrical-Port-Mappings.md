@@ -1,6 +1,6 @@
 Last Updated 2/3/2016
 
-# Digital Inputs & Outputs
+# RIO Onboard Digital Inputs & Outputs
 
 | Port  | Function | Direction | Notes                                |
 |-------|----------|-----------|--------------------------------------|
@@ -16,7 +16,20 @@ Last Updated 2/3/2016
 | DIO9  |          |           |                                      |
 
 
-# PWM Outputs
+# RIO Onboard PWM Outputs
+
+| Port | Function | Direction | Notes                        |
+|------|----------|-----------|------------------------------|
+| PWM0 | DT - LF  | OUT       | Left Front Drivetrain Motor  |
+| PWM1 | DT - LB  | OUT       | Left Rear Drivetrain Motor   |
+| PWM2 | DT - RF  | OUT       | Right Front Drivetrain Motor |
+| PWM3 | DT - RB  | OUT       | Right Rear Drivetrain Motor  |
+| PWM4 | TM       | OUT       | Tape Measure extension motor |
+| PWM5 |          |           |                              |
+| PWM6 |          |           |                              |
+| PWM7 |          |           |                              |
+| PWM8 |          |           |                              |
+| PWM9 |          |           |                              |
 
 # CAN Bus
 
