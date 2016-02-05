@@ -9,7 +9,8 @@
 | RY       | Axis   |          |                 |
 | LBumper  | Button | Upshft   | Commands the robot to shift into high gear |
 | RBumper  | Button | Dnshft   | Commands the robot to shift into low gear |
-| Triggers | Axis   | Auto-Align | Execute auto-alignment routine  |
+| L Trigger | Axis   |  |   |
+| R Trigger | Axis   | Auto-Align | Execute auto-alignment routine  |
 | Y        | Button | Cam Fwd  | Move camera to the drive-fwd position  |
 | A        | Button | Cam Rev  | Move camera to the drive-reverse position  |
 | B        | Button | Cam Shoot | Move camera to the shooting position |
@@ -30,7 +31,8 @@
 | RY       | Axis   | Sally Port Arm Axis 2 | TBD          |
 | LBumper  | Button | Command Intake | While held, intake motors are run until button released or a ball is detected lodged in the carry position |
 | RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction. Auto-stop when ball detected in intake |
-| Triggers | Axis   | Winch Retract | Retracts winch to raise robot |
+| R Trigger | Axis   | Winch Retract | Retracts winch to raise robot |
+| L Triggers | Axis   | Pneumatic Arm Assist | if > 50%, pneumatic assist to drawbridge arm activated |
 | B        | Button | Command Shot | When held, Injects ball into spinning launch wheel |
 | A        | Button | Lower Intake Arm | When pressed, arm intake is moved to the down position  |
 | Y        | Button | Raise Intake Arm | When pressed, arm intake is moved to the up position  |
