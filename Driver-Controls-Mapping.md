@@ -27,8 +27,8 @@
 |----------|--------|----------|-----------------|
 | LX       | Axis   |          |                 |
 | LY       | Axis   | Climb Mechanism Extension  | Extends or retracts the tape measure for placing the climb hook |
-| RX       | Axis   | Sally Port Arm Axis 1 | TBD          |
-| RY       | Axis   | Sally Port Arm Axis 2 | TBD          |
+| RX       | Axis   | Sally Port Arm Axis 1 | TBD |
+|          |        |          |                 |
 | LBumper  | Button | Command Intake | While held, intake motors are run until button released or a ball is detected lodged in the carry position |
 | RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction. Auto-stop when ball detected in intake |
 | R Trigger | Axis   | Winch Retract | Retracts winch to raise robot |
