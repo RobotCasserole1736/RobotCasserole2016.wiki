@@ -27,7 +27,7 @@
 |----------|--------|----------|-----------------|
 | LX       | Axis   |          |                 |
 | LY       | Axis   | Climb Mechanism Extension  | Extends or retracts the tape measure for placing the climb hook |
-| RX       | Axis   | Sally Port Arm Axis 1 | TBD |
+| RX       | Axis   | Drawbridge Arm Axis | Retracts/extends Drawbridge arm |
 |          |        |          |                 |
 | LBumper  | Button | Command Intake | While held, intake motors are run until button released or a ball is detected lodged in the carry position |
 | RBumper  | Button | Command Eject  | While held, intake motors are run in the eject direction. Auto-stop when ball detected in intake |
