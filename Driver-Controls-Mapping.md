@@ -9,7 +9,7 @@
 | RY       | Axis   |          |                 |
 | LBumper  | Button | Upshft   | Commands the robot to shift into high gear |
 | RBumper  | Button | Dnshft   | Commands the robot to shift into low gear |
-| L Trigger | Axis   |  |   |
+| L Trigger | Axis   | Reverse Ctrl | Reverse the driver input controls when held  |
 | R Trigger | Axis   | Auto-Align | Execute auto-alignment routine  |
 | Y        | Button | Cam Fwd  | Move camera to the drive-fwd position  |
 | A        | Button | Cam Rev  | Move camera to the drive-reverse position  |
