@@ -1,6 +1,8 @@
 # Introduction #
 We tried to use the KOP gyro. Unfortunately, although accurate, there was a lot of lag between a change in angle and registering it in the RoboRio. In addition, the gyro could only read up to 250 deg/sec, which was a major limitation. As a result, we decided to use a more expensive gyro, the L3G4200D (https://www.sparkfun.com/products/10612). This gyro communicates over I2C, so we needed to develop a new API. Although libraries do exist, a more "homebrewed" approach was taken for learning and to make sure it performed exactly as needed.
 
+![gyro](https://cdn.sparkfun.com//assets/parts/5/2/6/6/10612-02.jpg)
+
 # Public Interface to Gyro API #
 
 This might be the only part of the API you care about. That's ok. Here's how you use the gyro:
