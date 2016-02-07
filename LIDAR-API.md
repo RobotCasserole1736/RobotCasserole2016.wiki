@@ -2,6 +2,8 @@
 
 To write this API, I went to [someone else's github](https://gist.github.com/tech2077/c4ba2d344bdfcddd48d2/) to download a file which _strongly_ influenced how this api was written.
 
+![LidarPic](http://www.pulsedlight3d.com/cdn.shopify.com/s/files/1/0716/9251/t/11/assets/home-hero-product-image-707163137440646308.png)
+
 # LIDAR Introduction #
 
 LIDAR is a technology. There exists a [wikipedia page](http://en.wikipedia.org/wiki/Lidar) about LIDAR.
