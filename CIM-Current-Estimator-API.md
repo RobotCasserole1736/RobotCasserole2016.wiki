@@ -5,7 +5,7 @@ For the 2016 drivetrain control strategies, it is useful to be able to estimate 
 
 Algorithm used is based on part of [this whitepaper](https://drive.google.com/file/d/0B2F89Kf8yBh9SFVYOEVuR1dXa00/view?usp=sharing)
 
-[Imgur](http://i.imgur.com/WE0ZLny.png)
+![Imgur](http://i.imgur.com/WE0ZLny.png)
 
 # Methods
 
