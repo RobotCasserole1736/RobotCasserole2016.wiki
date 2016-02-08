@@ -6,6 +6,8 @@ We can use this to do cool patterns and indicate different things to the driver.
 
 This API hides the complexity of the underlying SPI communication protocol and abstracts the control to LED indexes and colors. If you're curious how the LED's work, reference [this datasheet](https://www.adafruit.com/datasheets/APA102.pdf).
 
+![colors!](https://www.adafruit.com/images/970x728/2237-09.jpg)
+
 # Constructor
 
 The constructor initializes the internal data structures, and starts up the SPI data link to the LED strips. The constructor needs one argument to tell it the total number of LED's connected to this SPI link. The SPI library assumes the LED's are connected to the onboard SPI on the roboRIO on ChipSelect line 0 (Although they don't use a chip-select signal, no other SPI device can use CS0. This also means the LED strip must be the sole device on the onboard SPI bus).
