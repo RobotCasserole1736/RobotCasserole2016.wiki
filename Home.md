@@ -1,4 +1,4 @@
-![hat](http://robotcasserole.org/wp-content/uploads/2015/01/Red-Hat-300x218-e1422396811351.jpg)
+![hat](http://robotcasserole.org/wp-content/uploads/2015/01/Red-Hat-300x218-e1422396811351.jpg) ![rusty](https://pbs.twimg.com/profile_images/551207496950358016/ykK2_9Bq.jpeg)
 
 # Robot Casserole 2016 Software Wiki
 
