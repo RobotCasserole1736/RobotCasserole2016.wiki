@@ -1,5 +1,5 @@
 # Introduction
-The Adafruit breakout board for the TCS34725 is an RGBW color sensor. It has a built-in LED which projects white light onto a surface. The reflected light falls upon detectors set up to look for red, green, and blue wavelengths, as well as a set of detectors that respond to all wavelengths. Using this color data, subtle changes in the color of an object can be detected. The values read by these detectors are converted to digital numbers, and stored in internal registers. They can be read out over a serial communication protocol called I2C.
+The [Adafruit breakout board for the TCS34725](https://www.adafruit.com/products/1334) is an RGBW color sensor. It has a built-in LED which projects white light onto a surface. The reflected light falls upon detectors set up to look for red, green, and blue wavelengths, as well as a set of detectors that respond to all wavelengths. Using this color data, subtle changes in the color of an object can be detected. The values read by these detectors are converted to digital numbers, and stored in internal registers. They can be read out over a serial communication protocol called I2C.
 
 The net desired use of the sensor is to detect the change in reflectivity on the floor, where it transistions from tape to carpet. This can be used for alignment with respect to the tower for shots, as well as autonomous. 
 
