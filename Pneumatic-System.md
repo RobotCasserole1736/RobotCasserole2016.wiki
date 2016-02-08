@@ -10,14 +10,12 @@ Use the [compressor](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/
 
 # Solenoid
 
-There are some solenoids on the robot. All are double-solenoids (one circuit to push the valve one way, another to push it the opposite direction). Therefore, the [doubleSolenoid](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/DoubleSolenoid.html) class is used.
+There are some solenoids on the robot. All are standard solenoids, therefore, the [Solenoid](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/Solenoid.html) class is used.
 
-The following variables map each double solenoid to the physical ports numbers they are connected to on the Pneumatic Control Module (PCM). Confirm these connections with electrical team.
+The following variables map each solenoid to the physical ports numbers they are connected to on the Pneumatic Control Module (PCM). Confirm these connections with electrical team.
 
-    static final int SHIFTER_SOL_PCM_PORT_FWD = 1;
-    static final int SHIFTER_SOL_PCM_PORT_REV = 2;
-    static final int INTAKE_SOL_PCM_PORT_FWD = 3;
-    static final int INTAKE_SOL_PCM_PORT_REV = 4;
+    static final int SHIFTER_SOL_CHANNEL = 1;
+    static final int INTAKE_SOL_CHANNEL = 2;
 
 # Controls
 
