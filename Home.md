@@ -1,4 +1,6 @@
-# ![hat](http://robotcasserole.org/wp-content/uploads/2015/01/Red-Hat-300x218-e1422396811351.jpg) Robot Casserole 2016 Software Wiki
+![hat](http://robotcasserole.org/wp-content/uploads/2015/01/Red-Hat-300x218-e1422396811351.jpg)
+
+# Robot Casserole 2016 Software Wiki
 
 Welcome to the RobotCasserole2016 wiki! This set of pages will be used to document our software, including custom API's for various sensors, control algorithms, etc. Developers, please update this as you create new features.
 
