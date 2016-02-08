@@ -3,6 +3,7 @@ The [Adafruit breakout board for the TCS34725](https://www.adafruit.com/products
 
 The net desired use of the sensor is to detect the change in reflectivity on the floor, where it transistions from tape to carpet. This can be used for alignment with respect to the tower for shots, as well as autonomous. 
 
+![color sensor! woo!](https://www.adafruit.com/images/970x728/1334-00.jpg)
 
 # Constructor
 
