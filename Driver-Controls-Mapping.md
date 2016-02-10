@@ -41,6 +41,10 @@
 | A        | Button | Lower Intake Arm | When pressed, arm intake is moved to the down position  |
 | Y        | Button | Raise Intake Arm | When pressed, arm intake is moved to the up position  |
 | X        | Button | Command Prep-to-shoot | moves ball to prep-to-shoot pos then spools up launch wheel |
+| POV UP    | POVHAT | Cam Fwd  | Move camera to the drive-fwd position  |
+| POV DN    | POVHAT | Cam Rev  | Move camera to the drive-reverse position  |
+| POV RT    | POVHAT | Cam Shoot | Move camera to the shooting position |
+| POV LF    | POVHAT | Cam Climb | Move camera to the climbing view position |
 | Back     | Button |  Intake Override  | When held, intake motors are turned at full power to intake. Does not acknowledge "ball present" sensor - designed to help clear jams. |
 | Start    | Button | Winch Enable | Must be held down to enable retracting the winch or moving the measuring tape |
 |          |        |          |                 |
