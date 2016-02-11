@@ -1,4 +1,4 @@
-![Xbox controller](https://upload.wikimedia.org/wikipedia/commons/2/2c/360_controller.svg)
+![Xbox controller](https://upload.wikimedia.org/wikipedia/commons/2/2c/360_controller.svg) (1)
 
 # Driver 1 (Drivetrain) - XBOX Controller
 | Input    | Type   | Function | Description     |
@@ -49,3 +49,6 @@
 | Start    | Button | Winch Enable | Must be held down to enable retracting the winch or moving the measuring tape |
 |          |        |          |                 |
 |          |        |          |                 |
+
+
+(1) - image created by Alphathon
