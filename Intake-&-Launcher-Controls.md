@@ -78,9 +78,13 @@ It is guessed that simply reversing the intake motor at a slow velocity for a fi
 
 Once the ball has been retracted, it is time to start getting the launch wheel up to speed. In this state, the launch wheel setpoint is commanded to the proper launch velocity. The error is monitored - once the launch wheel is sufficiently close to its setpoint, we can move to the next state.
 
+As a safety backup, the launch may be cancelled by pressing the intake button again. This will jump straight to the wait-for-spooldown state. If the intake button continues to be held, the state machine will tick through to the intake state to lock the boulder back into the carry position.
+
 ### Wait for Launch
 
 In this state, the launch wheel is rotating sufficiently fast to power the boulder into the goal. If the wheel ever deviates from the speed setpoint, we will regress into the previous state and wait for the proper speed to be achieved. Once the driver commands a launch, we progress to the next state.
+
+As a safety backup, the launch may be cancelled by pressing the intake button again. This will jump straight to the wait-for-spooldown state. If the intake button continues to be held, the state machine will tick through to the intake state to lock the boulder back into the carry position.
 
 ### Launch
 
