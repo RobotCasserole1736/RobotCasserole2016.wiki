@@ -36,6 +36,8 @@ If scoring in the high goal is desired, the manipulator operator should press an
 
 If a more rapid launch is needed, the manipulator operator may instead press and hold the **Launch Button**. This will force the launch mechanism through the full launch sequence as fast as possible.
 
+If the shooter has been prepped to take a shot, but the driver wishes to cancel, the **Intake Button** should be held. This will spool down the launch wheel and lock the ball back in the carry position.
+
 If at any time it is desired to get rid of a boulder in the intake system, press and hold the **Eject Button** until the boulder is ejected from the intake.
 
 In the event of a failure of the "Ball in Carry Position" sensor, the manipulator operator may press and hold the **Intake Override Button**. This will run the intake to pull in boulders, but will not automatically stop once the builder is in the carry position. Additionally, when the button is releases, it will be assumed that the boulder is seated properly in the carry position. The operator must take care to ensure the ball is in fact seated properly, and not run the intake too long - this might damage the boulder and induce a penalty.
@@ -98,7 +100,7 @@ Once the ball has been launched, it will take some time for the launch wheel spe
 
 ### Intake Override
 
-In the event of an intake sensor failure, we will not be able to determine if a ball is in the carry position or not. Additionally, since the sensor just produces a boolean, it is guarnteed to fail in range (ie, get stuck at 1 or 0). In either case, the failure is undetectable in software, and will limit operation severely. 
+In the event of an intake sensor failure, we will not be able to determine if a ball is in the carry position or not. Additionally, since the sensor just produces a boolean, it is guaranteed to fail in range (ie, get stuck at 1 or 0). In either case, the failure is undetectable in software, and will limit operation severely. 
 
 To overcome this, a special intake button is provided which bypasses the sensor restriction. This button should be used with caution, as not stopping the intake with a ball in the carry position can easily damage the ball.
 
