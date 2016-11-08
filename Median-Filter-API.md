@@ -20,6 +20,8 @@ This is where the filter is actually applied to the signal. The input is the pre
 
 The median filter takes a time-varying input and outputs the median value of that over the past few samples. How many samples are considered is controlled by the length of the filter. By taking the median, the filter rejects large, random perturbations to the signal value (shot noise). See this graph for another explanation:
 
-![Median Filter Operation](http://www.originlab.com/doc%5Cen/UserGuide/images/Smoothing/Smoothing1.gif)
+![Median Filter Operation](http://i.imgur.com/fooSubG.gif)
+
+This is a simulation where a sensor's measured value drops out frequently and briefly (usually a bad electrical connection). Even in the case of a partial electrical failure, the median-filtered signal is a reasonable representation of the actual sensor value.
 
 Since this median operation only looks backward in time, the longer filter lengths induce delay into the signal. Additionally, since taking the median involves a sort operation, there is a non-linear relationship between processing time and filter length (ie, doubling the length will more than double the time to process).
